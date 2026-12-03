@@ -61,7 +61,7 @@ FEATURES THAT USED THE OLD SERVER - NOW WORKING IN THE BROWSER
   search, category list and Back button.
 - Compliance Calendar "Pick Date".
 - Careers form: opens the applicant's email app addressed to
-  admin@svad.org.in with the application filled in (they attach their CV).
+  admin@casvad.in with the application filled in (they attach their CV).
 - Query form: same, opens the visitor's email app.
 - "Email Login" now opens Zoho Mail (the firm's email is on Zoho;
   mail.svad.org.in never existed).
